@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "C:/Users/Admin/Desktop/workshop-app",
+  "configFile": null,
+  "mode": "development",
+  "pid": 50712,
+  "startTime": "win32:639325612324886963",
+  "urls": {
+    "local": [
+      "http://localhost:5173/"
+    ],
+    "network": []
+  }
+}
